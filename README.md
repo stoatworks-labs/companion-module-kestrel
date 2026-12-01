@@ -16,12 +16,12 @@ The [project page](https://stoatworks-labs.com/software/companion-kestrel/) has 
 
 ## Download
 
-**[v1.0.3](https://github.com/stoatworks-labs/companion-module-kestrel/releases/tag/v1.0.3)**
+**[v1.0.4](https://github.com/stoatworks-labs/companion-module-kestrel/releases/tag/v1.0.4)**
 
 This release contains:
 
-- [`companion-module-kestrel-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-kestrel/releases/latest/download/companion-module-kestrel-pkg.tgz) — npm package, 24 KB
-- [`kestrel-1.0.3.tgz`](https://github.com/stoatworks-labs/companion-module-kestrel/releases/download/v1.0.3/kestrel-1.0.3.tgz) — npm package, 24 KB
+- [`companion-module-kestrel-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-kestrel/releases/latest/download/companion-module-kestrel-pkg.tgz) — npm package, 25 KB
+- [`kestrel-1.0.4.tgz`](https://github.com/stoatworks-labs/companion-module-kestrel/releases/download/v1.0.4/kestrel-1.0.4.tgz) — npm package, 25 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-kestrel/releases](https://github.com/stoatworks-labs/companion-module-kestrel/releases).
 
